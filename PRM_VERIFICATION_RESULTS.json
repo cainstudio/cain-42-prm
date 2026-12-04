@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.prm.verification.v1",
+ "command": "python3 -I verify_prm_offline.py <clean-copy>",
+ "output": "69/69 checks passed",
+ "exit_code": 0
+}
